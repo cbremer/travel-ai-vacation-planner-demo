@@ -22,6 +22,13 @@ function tripDataAssets(): Plugin {
 
 export default defineConfig({
   base: './',
+  // Loopback only. GHSA-p4f5-76q4-ffq7 is reachable when the dev server is exposed with host: true or 0.0.0.0.
+  server: {
+    host: '127.0.0.1',
+  },
+  preview: {
+    host: '127.0.0.1',
+  },
   build: {
     outDir: 'dist/app',
     emptyOutDir: true,

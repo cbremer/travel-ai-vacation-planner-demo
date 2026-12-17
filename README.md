@@ -35,6 +35,8 @@ npm install
 npm run dev
 ```
 
+The dev server listens on 127.0.0.1 only.
+
 Create a new private repository for your customized version before adding personal information. Do not push real trip data back to this template repository.
 
 Then give your agent the itinerary and use the prompt in [CUSTOMIZE_WITH_AN_AGENT.md](CUSTOMIZE_WITH_AN_AGENT.md).

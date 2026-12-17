@@ -28,7 +28,7 @@ npm run build
 npm run preview
 ```
 
-Vite Preview is useful for verification, but it is not intended to be a permanent production server.
+Vite Preview is useful for verification, but it is not intended to be a permanent production server. `npm run dev` and `npm run preview` listen on 127.0.0.1. Do not set the host to `true` or `0.0.0.0`.
 
 ## Private serving with Tailscale
 
